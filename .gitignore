@@ -6,3 +6,6 @@ target
 rustc-ice-*.txt
 .claude
 .zed
+
+# OS specific
+.DS_Store

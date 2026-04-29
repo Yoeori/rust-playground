@@ -1,3 +1,7 @@
 [workspace]
+members = [
+    "hello-api",
+    "hello-dioxus",
+    "playground",
+]
 resolver = "3"
-members = ["hello-api","playground"]
