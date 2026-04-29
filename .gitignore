@@ -4,3 +4,5 @@ target
 *.pdb
 **/mutants.out*/
 rustc-ice-*.txt
+.claude
+.zed
